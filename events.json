@@ -1,0 +1,68 @@
+{
+  "barcelona": {
+    "id": "barcelona",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Seminari Socràtic #19",
+        "url": "https://bitdevsbarcelona.org/socratic-seminar-19/",
+        "date": "2026-12-22"
+      }
+    ]
+  },
+  "minneapolis": {
+    "id": "minneapolis",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Socratic Seminar 45",
+        "url": "https://bitdevsmpls.org/2026-12-08-socratic-seminar-45",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  "san-juan": {
+    "id": "san-juan",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Socratic Seminar 32",
+        "url": "https://sanjuanbitdevs.org/2027-01-26-socratic-seminar-32",
+        "date": "2027-01-26"
+      }
+    ]
+  },
+  "santiago": {
+    "id": "santiago",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Seminario Socrático #17",
+        "url": "https://santiagobitdevs.com/2026-12-08-socratic-seminar-17",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  "sao-paulo": {
+    "id": "sao-paulo",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 051",
+        "url": "https://saopaulobitdevs.org/2026-12-17-socratic-seminar-051",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  "vancouver": {
+    "id": "vancouver",
+    "fetchedAt": "2026-12-04T14:21:53.952Z",
+    "events": [
+      {
+        "title": "Vancouver Socratic 044",
+        "url": "https://bitdevs.ca/2027-01-26-vancouver-socratic-44",
+        "date": "2027-01-26"
+      }
+    ]
+  }
+}
