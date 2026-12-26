@@ -1,0 +1,68 @@
+{
+  "amsterdam": {
+    "id": "amsterdam",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "BitDevs Amsterdam, January 7, 2027",
+        "url": "https://bitdevsamsterdam.org/2027-01-07-january-bitdevs-amsterdam",
+        "date": "2027-01-07"
+      }
+    ]
+  },
+  "belo-horizonte": {
+    "id": "belo-horizonte",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 32",
+        "url": "https://bhbitdevs.org/2027-01-27-socratic-seminar-32",
+        "date": "2027-01-27"
+      }
+    ]
+  },
+  "curitiba": {
+    "id": "curitiba",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "Seminário Socrático 021",
+        "url": "https://curitibabitdevs.org/2027-01-22-socratic-seminar-021",
+        "date": "2027-01-22"
+      }
+    ]
+  },
+  "goma": {
+    "id": "goma",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "Séminaire Socratique #19",
+        "url": "https://bitdevsgoma.org/2026-12-26-socratic-seminar-19.html",
+        "date": "2026-12-26"
+      }
+    ]
+  },
+  "san-juan": {
+    "id": "san-juan",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "Socratic Seminar 32",
+        "url": "https://sanjuanbitdevs.org/2027-01-26-socratic-seminar-32",
+        "date": "2027-01-26"
+      }
+    ]
+  },
+  "vancouver": {
+    "id": "vancouver",
+    "fetchedAt": "2026-12-26T12:29:48.068Z",
+    "events": [
+      {
+        "title": "Vancouver Socratic 044",
+        "url": "https://bitdevs.ca/2027-01-26-vancouver-socratic-44",
+        "date": "2027-01-26"
+      }
+    ]
+  }
+}
